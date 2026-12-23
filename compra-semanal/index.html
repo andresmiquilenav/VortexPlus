@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%2790%27 font-size=%2790%27%3E%F0%9F%8C%80%3C/text%3E%3C/svg%3E">
+<title>VORTEX + · Compra semanal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;700&display=swap" rel="stylesheet">
+<script>if(window.self!==window.top)document.documentElement.className+=" embed";</script>
+<style>
+:root{--bg:#0a0606;--card:#130a0a;--fg:#f2ecec;--mut:#a39494;--line:#2c1a1a;--acc:#d71a1a;--acc2:#ff5a5a;--warn:#f2a35e;--bad:#ff6b6b;--low:rgba(215,26,26,.14);--serif:"Zilla Slab",Georgia,serif;color-scheme:dark;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);background:var(--bg)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--fg);background:radial-gradient(900px 420px at 50% 0,#3b0a0a 0,rgba(59,10,10,0) 70%),var(--bg);font:15px/1.45 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1040px;margin:0 auto;padding:18px 16px 0}
+.hd{text-align:center;margin-bottom:14px}
+.brand{font:700 2.3rem/1.1 var(--serif);margin:0;letter-spacing:.01em}.brand span{color:var(--acc2);font-size:.55em;vertical-align:.7em;margin-left:3px}
+.sub{margin:4px 0 0;color:var(--mut);font-style:italic}
+h2{font:700 1.05rem var(--serif);margin:20px 0 8px}
+.steps{display:flex;gap:8px;justify-content:center;margin-bottom:16px}
+.steps span{padding:6px 16px;border:1px solid #4a2b2b;border-radius:999px;color:var(--mut);font-size:.85rem}
+.steps span.on{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+.card{background:linear-gradient(180deg,#180e0e,#0f0808);border:1px solid var(--line);border-top:2px solid var(--acc);border-radius:3px;padding:10px}
+.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:620px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--acc2);font-weight:700}
+tr.low td{background:var(--low)}
+.mut{color:var(--mut)}
+input,select,textarea{font:inherit;color:var(--fg);background:transparent;border:0;border-bottom:1px solid #4a2b2b;border-radius:0;padding:5px 4px}
+select{background:#130a0a}option{background:#130a0a;color:var(--fg)}
+input:focus-visible,select:focus-visible{outline:none;border-bottom-color:var(--acc2);box-shadow:0 1px 0 var(--acc2)}
+td input[type=number]{width:86px;text-align:right;font-weight:700}
+td input.st{width:96px;background:rgba(215,26,26,.1);border-bottom-color:var(--acc2)}
+td select{max-width:150px}
+input[type=checkbox]{width:20px;height:20px;accent-color:var(--acc);border:0}
+input.sw{-webkit-appearance:none;appearance:none;width:44px;height:24px;border-radius:999px;background:#3a2a2a;position:relative;border:0;cursor:pointer;flex:none}
+input.sw::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:left .15s}
+input.sw:checked{background:var(--acc)}input.sw:checked::after{left:23px}
+input.sw:focus-visible{box-shadow:0 0 0 2px var(--acc2)}
+input.nm{width:200px}
+.row{display:flex;gap:14px;flex-wrap:wrap;align-items:end;margin-bottom:12px}
+.row label{display:flex;flex-direction:column;font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--acc2);font-weight:700;gap:3px}
+.row label.tg{flex-direction:row;align-items:center;gap:10px;text-transform:none;letter-spacing:0;font-size:.9rem;color:var(--fg);font-weight:400}
+button{font:inherit;border:1px solid #4a2b2b;background:transparent;color:var(--fg);border-radius:3px;padding:8px 14px;cursor:pointer}
+button:hover{border-color:var(--acc2)}
+button.p{background:linear-gradient(180deg,#e32222,#b81212);border-color:#e32222;color:#fff;font-weight:700}
+button:disabled{opacity:.4;cursor:default}
+button:focus-visible{outline:2px solid var(--acc2);outline-offset:2px}
+.bar{position:sticky;bottom:0;display:flex;justify-content:space-between;align-items:center;gap:10px;margin:12px -16px 0;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:#0f0808;border-top:2px solid var(--acc)}
+.tot{display:flex;gap:26px;flex-wrap:wrap;align-items:end;margin:14px 0 4px}
+.tot div{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--acc2);font-weight:700}
+.tot strong{display:block;font-variant-numeric:lining-nums tabular-nums;font:700 1.25rem var(--serif);letter-spacing:0;text-transform:none;color:var(--fg)}
+.tot #ti{font-size:2.4rem;line-height:1.1;background:linear-gradient(180deg,#ffc9c9,#e32222);-webkit-background-clip:text;background-clip:text;color:transparent}
+#alert,#miss{margin-top:6px;font-weight:600}.bad{color:var(--bad)}.warn{color:var(--warn)}
+textarea{width:100%;height:120px;resize:vertical;border:1px solid var(--line);background:#0f0808;padding:8px}
+button.fold{padding:0;border:0;background:transparent;color:var(--acc2);font:inherit;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;cursor:pointer}
+#s2.fold-stock .sv{display:none}
+button.x{padding:3px 9px;border-color:transparent;color:var(--mut)}button.x:hover{color:var(--bad);border-color:var(--bad)}
+[hidden]{display:none!important}
+.embed .hd{display:none}.embed main{padding-top:8px}
+</style>
+</head>
+<body>
+<main>
+<header class="hd"><h1 class="brand">VORTEX<span>+</span></h1><p class="sub">Compra semanal · Patio Constructor</p></header>
+<div class="steps"><span id="t1" class="on">1 Conteo</span><span id="t2">2 Compra</span></div>
+
+<section id="s1">
+<div class="row">
+<label>Buscar producto<input id="sq" class="nm" placeholder="ej. pino, clavo"></label>
+<label class="tg"><input type="checkbox" id="only" class="sw"> Mostrar solo lo que hay que reponer</label>
+<button id="clr">Limpiar conteo</button>
+</div>
+<div class="card wrap"><table>
+<thead><tr><th>Producto</th><th>Ventas 3 meses</th><th>Stock de seguridad (fijo)</th><th>Stock actual</th><th>Pedido sugerido</th><th>Comprar</th></tr></thead>
+<tbody id="b1"></tbody></table></div>
+<div class="bar"><span><b id="cnt">0</b> productos para comprar</span><button class="p" id="go" disabled>Continuar</button></div>
+</section>
+
+<section id="s2" hidden>
+<div class="row"><button id="back">← Volver al conteo</button></div>
+<div class="row">
+<label>Filtrar por proveedor<select id="fp"></select></label>
+<label>Agregar proveedor<input id="np" class="nm" placeholder="nombre"></label><button id="addp">Agregar</button>
+<label>Tope de compra semanal, neto ($)<input id="tope" type="number" min="0" step="10000" placeholder="0 = sin tope" style="width:150px"></label>
+</div>
+<div class="card wrap"><table>
+<thead><tr><th>Producto</th><th class="c-stock"><button type="button" class="fold" id="fold-stock" aria-expanded="true" aria-controls="b2">Stock ▾</button></th><th>Cantidad</th><th>Valor neto unitario ($)</th><th>Proveedor</th><th>Subtotal neto</th><th></th></tr></thead>
+<tbody id="b2"></tbody></table></div>
+<div class="tot"><div>Total neto<strong id="tn">$0</strong></div><div>IVA 19%<strong id="tv">$0</strong></div><div>Total con IVA<strong id="ti">$0</strong></div><div>Peso<strong id="tk">0 kg</strong></div></div>
+<div id="miss" class="warn"></div><div id="alert" class="bad"></div>
+<h2>Resumen por proveedor</h2>
+<div class="card wrap"><table style="min-width:420px"><thead><tr><th>Proveedor</th><th>Productos</th><th>Neto</th><th>Con IVA</th></tr></thead><tbody id="sum"></tbody></table></div>
+<h2>Pedido en texto</h2>
+<textarea id="txt" readonly></textarea>
+</section>
+</main>
+<script>
+var K='abast_pc_v3',PV={S:'Sodimac',P:'Prodalam',I:'Imperial'};
+var RAW='CEMENTO MELON 25KG|1231|48||25;CEMENTO PREPARADO H20|239|12|3525|25|P;ADHESIVO CERAMICO SACO 25KG|83|7|2896|25|S;ADHESIVO CERAMICO PASTA 25KG|1|2|19800|25|P;ADHESIVO CERAMICO PASTA 15KG|3|2||15;ADHESIVO CERAMICO PASTA 6KG|15|3||6;PINO BRUTO 2X2|339|40|1477||S;PINO BRUTO 2X3|283|40|2213||S;PINO BRUTO 2X4|46|12|||S;PINO BRUTO 1X4|145|20|1477||S;PINO CEPILLADO 1X2|156|24|1143||S;CAÑERIA TIPO L X 6M|6|2|35650||I;CAÑERIA TIPO M X 6M|5|2|26742||I;TUBO BAJADA CANALETA 80MM|8|4;CANALETA BLANCA X 4MTS|14|4;TUBO PVC SANITARIO 110MM|29|10;TUBO PVC SANITARIO 75MM|11|10;TUBO PVC SANITARIO 50MM|12|10;TUBO PVC SANITARIO 40MM|16|10;TUBO PVC HIDRAULICO 20MM|37|10;TUBO PVC HIDRAULICO 25MM|12|10;TUBO PVC HIDRAULICO 32MM|9|10;TUBO PPR 20MM|90|12;TUBO PPR 25MM|27|12;TUBO PPR 32MM|11|12;TERCIADO ESTRUCTURAL 18MM|9|4|18598||S;TERCIADO ESTRUCTURAL 15MM|22|4;TERCIADO ESTRUCTURAL 12MM|19|4|15025||S;TERCIADO ESTRUCTURAL 9MM|28|4|12423||S;TERCIADO RANURADO 9MM|13|4|15039||S;PLANCHA INTERNIT 4MM|15|4;PLANCHA INTERNIT 6MM|5|4;PLANCHA INTERNIT 8MM|5|4;PLANCHA VOLCANITA 10MM|35|4;OSB 9,5MM 120 X 240|34|6;ZINC ACANALADO 3.66M|3|10|9990||P;ZINC ACANALADO 3.00M|12|10|7852||P;ZINC ACANALADO 2.50M|2|10;ZINC ACANALADO 2.00M|11|10;ZINC 5V 3.50M|6|10;ZINC 5V 3.00M|2|10;ZINC 5V 2.50M|12|10;ZINC 5V 2.00M|6|10;CARBOLINEO 1GALON|12|3|8818||S;ESMALTE SINTETICO NEGRO 1 GALON|15|4;ANTICORROSIVO NEGRO 1 GALON|18|4;LANA VIDRIO O50MM|1|2;LANA MINERAL GRANULADA 5KG|5|2||5;SKA 3 ACELERANTE BIDON|11|2|10916||P;PASTA MURO TAJAMAR 1 GALON|10|4;AISLAPOL 50MM|5|2;PAPEL FIELTRO 10/40 40M2|3|3|7949||S;MEMBRANA HIDROFUGA 40M2|4|3;MARCO PUERTA 4"|9|4;MARCO PUERTA 5"|1|1;MARCO PUERTA 6"|0|1;GUARDAPOLVO 2"|63|40;GUARDAPOLVO 3"|67|40;CUARTO RODON|77|20;MEDIA CAÑA|30|20;CORNISA FINGER|49|20;PILASTRA|44|20;MATACANTO FINGER|17|20;JUNQUILLO|5|20;POLICARBONATO ACANALADO 3.00M|9|10;POLICARBONATO ACANALADO 2.50M|6|10;POLICARBONATO ACANALADO 2.00M|2|10;HACHA CASCO 4 1/2|6|4;CARRETILLA|8|2;RUEDA CARRETILLA|34|8;AGUA VERDE 1 BIDON|17|10;POLIETILENO|215|50;TIRA CONDUIT 16MM|92|30;TIRA CONDUIT 20MM|75|20;TIRA CONDUIT 25MM|0|20;BANDEJA ELECTRICA 20X10|135|40;BANDEJA ELECTRICA 40X16|9|40;TAPAJUNTA|20|20;MALLA GALLINERA|53|20;MALLA HARNERO|2|20;CHUZO|4|2;MALLA RASCHELL|64|1;CLAVO 4"|360|25|1188||P;CLAVO 5"|14|12;CLAVO 3"|88|25|1188||P;CLAVO 2 1/2"|10|10;CLAVO 2"|14|10;CLAVO 1 1/2"|15|10;PUNTILLA 1 1/2"|13|12;PUNTILLA 1"|0|20;PUNTILLA 2"|22|20;CLAVO TECHO 2 1/2"|60|20|1706||P;CLAVO TINGLE 1 3/4"|9|20;GRAPA GALVANIZADA 1"|15|6';
+var DEF={tope:'',provs:['Sodimac','Prodalam','Imperial','Forvir'],p:RAW.split(';').map(function(l){var r=l.split('|');return{n:r[0],v:+r[1]||0,s:+r[2]||0,c:+r[3]||0,k:+r[4]||0,pv:PV[r[5]]||'',st:''}})};
+function clone(o){return JSON.parse(JSON.stringify(o))}
+function load(){try{var j=localStorage.getItem(K);if(j){var d=JSON.parse(j),m={};DEF.p.forEach(function(x){m[x.n]=x.s});d.p.forEach(function(p){if(m[p.n]!==undefined)p.s=m[p.n]});return d}}catch(e){}return clone(DEF)}
+function save(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}}
+var S=load(),screen=1,armed=false;
+function $(i){return document.getElementById(i)}
+function num(x){var n=parseFloat(String(x).replace(',','.'));return isNaN(n)?0:n}
+function f(n){return Math.round(n).toLocaleString('es-CL')}
+function esc(t){return String(t).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}
+function has(p){return String(p.st).trim()!==''}
+function sug(p){return has(p)?Math.max(0,Math.ceil(num(p.s)-num(p.st))):0}
+function isSel(p){return p.sel!==undefined?p.sel:sug(p)>0}
+function qtyOf(p){return p.qty!==undefined&&String(p.qty)!==''?num(p.qty):sug(p)}
+function render1(){
+ $('b1').innerHTML=S.p.map(function(p,i){return '<tr id="r'+i+'"><td>'+esc(p.n)+'</td><td class="mut">'+f(p.v)+' ('+Math.round(p.v/13)+'/sem)</td><td><b>'+f(num(p.s))+'</b></td><td><input class="st" type="number" inputmode="decimal" min="0" data-i="'+i+'" data-f="st" value="'+esc(p.st)+'"></td><td><b id="q'+i+'">–</b></td><td><input type="checkbox" id="k'+i+'" data-i="'+i+'" data-f="sel" aria-label="Comprar"></td></tr>'}).join('');
+ calc1();
+}
+function calc1(){
+ var q=$('sq').value.toLowerCase(),o=$('only').checked,n=0;
+ S.p.forEach(function(p,i){var g=sug(p),sel=isSel(p),r=$('r'+i);
+  $('q'+i).textContent=has(p)?g:'–';$('k'+i).checked=sel;if(sel)n++;
+  r.style.display=(p.n.toLowerCase().indexOf(q)>-1&&(!o||g>0||sel))?'':'none';
+  r.className=has(p)&&g>0?'low':'';});
+ $('cnt').textContent=n;$('go').disabled=n===0;
+}
+function provOpts(cur){return '<option value="">Sin proveedor</option>'+S.provs.map(function(v){return '<option'+(v===cur?' selected':'')+'>'+esc(v)+'</option>'}).join('')}
+function fillFp(){var c=$('fp').value;$('fp').innerHTML='<option value="">Todos los proveedores</option>'+S.provs.map(function(v){return '<option>'+esc(v)+'</option>'}).join('')+'<option value="__none">Sin proveedor</option>';$('fp').value=c}
+function render2(){
+ fillFp();$('tope').value=S.tope||'';
+ var h='';
+ S.p.forEach(function(p,i){if(!isSel(p))return;
+  h+='<tr id="w'+i+'"><td>'+esc(p.n)+'</td><td class="mut c-stock"><span class="sv">'+(has(p)?f(num(p.st)):'–')+'</span></td><td><input type="number" inputmode="decimal" min="0" data-i="'+i+'" data-f="qty" value="'+qtyOf(p)+'"></td><td><input type="number" inputmode="decimal" min="0" data-i="'+i+'" data-f="c" value="'+(num(p.c)||'')+'"></td><td><select data-i="'+i+'" data-f="pv">'+provOpts(p.pv)+'</select></td><td id="u'+i+'">–</td><td><button type="button" class="x" data-rm="'+i+'" aria-label="Quitar de la compra">✕</button></td></tr>';});
+ $('b2').innerHTML=h||'<tr><td colspan="7" class="mut">No hay productos seleccionados. Vuelve al conteo y marca lo que vas a comprar.</td></tr>';
+ calc2();
+}
+function calc2(){
+ var fp=$('fp').value,net=0,kg=0,all=0,miss=0,by={},lines=[];
+ S.p.forEach(function(p,i){var r=$('w'+i);if(!r)return;
+  var qn=qtyOf(p),sub=qn*num(p.c),key=p.pv||'Sin proveedor';
+  by[key]=by[key]||{n:0,t:0};by[key].n++;by[key].t+=sub;all+=sub;
+  $('u'+i).textContent=num(p.c)>0?'$'+f(sub):'–';
+  var vis=!fp||(fp==='__none'?!p.pv:p.pv===fp);r.style.display=vis?'':'none';
+  if(vis){net+=sub;kg+=qn*num(p.k);if(qn>0)lines.push(qn+'  '+p.n);if(qn>0&&!(num(p.c)>0))miss++}});
+ $('tn').textContent='$'+f(net);$('tv').textContent='$'+f(net*0.19);$('ti').textContent='$'+f(net*1.19);$('tk').textContent=f(kg)+' kg';
+ $('miss').textContent=miss?'Faltan valores en '+miss+' producto'+(miss>1?'s':'')+'; el total está incompleto.':'';
+ var tp=num(S.tope);$('alert').textContent=(tp>0&&all>tp)?'La compra completa supera el tope por $'+f(all-tp)+' netos.':'';
+ var ks=Object.keys(by).sort();
+ $('sum').innerHTML=ks.map(function(k){return '<tr><td>'+esc(k)+'</td><td>'+by[k].n+'</td><td>$'+f(by[k].t)+'</td><td>$'+f(by[k].t*1.19)+'</td></tr>'}).join('')||'<tr><td colspan="4" class="mut">Sin productos</td></tr>';
+ $('txt').value=(fp&&fp!=='__none'?'Pedido '+fp+'\n':'Pedido\n')+lines.join('\n');
+}
+function aplicarFold(){$('s2').classList.toggle('fold-stock',!!S.fold);var b=$('fold-stock');b.textContent=S.fold?'Stock ▸':'Stock ▾';b.setAttribute('aria-expanded',S.fold?'false':'true')}
+function go(n){screen=n;$('s1').hidden=n!==1;$('s2').hidden=n!==2;$('t1').className=n===1?'on':'';$('t2').className=n===2?'on':'';if(n===2){render2();aplicarFold()}else calc1();window.scrollTo(0,0)}
+function onIn(ev){
+ var t=ev.target,fl=t.dataset&&t.dataset.f;
+ if(fl){var p=S.p[+t.dataset.i];
+  if(fl==='sel')p.sel=t.checked;else{p[fl]=t.value;if(fl==='st'||fl==='s')delete p.qty}
+  save();if(screen===1)calc1();else calc2();return}
+ if(t.id==='sq'||t.id==='only')calc1();
+ else if(t.id==='fp')calc2();
+ else if(t.id==='tope'){S.tope=t.value;save();calc2()}
+}
+document.addEventListener('input',onIn);document.addEventListener('change',onIn);
+document.addEventListener('click',function(ev){
+ var t=ev.target;
+ if(t.id==='go')go(2);else if(t.id==='back')go(1);
+ else if(t.id==='fold-stock'){S.fold=!S.fold;save();aplicarFold()}
+ else if(t.dataset&&t.dataset.rm!==undefined){var q=S.p[+t.dataset.rm];q.sel=false;delete q.qty;save();render2()}
+ else if(t.id==='addp'){var v=$('np').value.trim();if(v&&S.provs.indexOf(v)<0){S.provs.push(v);save();render2()}$('np').value=''}
+ else if(t.id==='txt')t.select();
+ else if(t.id==='clr'){
+  if(!armed){armed=true;t.textContent='¿Seguro? Haz clic otra vez';return}
+  armed=false;t.textContent='Limpiar conteo';
+  S.p.forEach(function(p){p.st='';delete p.sel;delete p.qty});save();render1();
+ }
+});
+document.addEventListener('keydown',function(ev){
+ if(ev.key!=='Enter'||!ev.target.classList.contains('st'))return;
+ var l=[].slice.call(document.querySelectorAll('input.st')).filter(function(x){return x.closest('tr').style.display!=='none'}),i=l.indexOf(ev.target);
+ if(l[i+1]){l[i+1].focus();l[i+1].select()}
+});
+render1();
+</script>
+</body>
+</html>
