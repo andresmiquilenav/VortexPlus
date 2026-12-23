@@ -818,6 +818,11 @@ document.addEventListener('DOMContentLoaded', function(){
           <svg class="dash-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-5 9 5v10l-9 5-9-5z"/><path d="M3 8l9 5 9-5"/><path d="M12 13v10"/></svg>
         </button>
       </div>
+      <div class="float-icon-wrap">
+        <button type="button" class="float-icon" data-goto="compra" data-tip="COMPRA SEMANAL" aria-label="Ir a Compra semanal">
+          <svg class="dash-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2.5 3.5h3l2.4 11.2a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L20.5 7H6.2"/></svg>
+        </button>
+      </div>
       <div class="float-icon-wrap pos-e">
         <button type="button" class="float-icon" id="btn-operaciones" data-tip="OPERACIONES" aria-label="Abrir Operaciones" aria-haspopup="dialog">
           <svg class="dash-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M7 7h10"/><path d="M7 12h3M7 16h3"/><path d="M14 12h3M14 16h3"/></svg>
@@ -832,6 +837,7 @@ document.addEventListener('DOMContentLoaded', function(){
     <button type="button" role="tab" id="tab-btn-transporte" aria-selected="false" aria-controls="tab-transporte">Transporte</button>
     <button type="button" role="tab" id="tab-btn-recepcion" aria-selected="false" aria-controls="tab-recepcion">Recepción</button>
     <button type="button" role="tab" id="tab-btn-inventario" aria-selected="false" aria-controls="tab-inventario">Inventario</button>
+    <button type="button" role="tab" id="tab-btn-compra" aria-selected="false" aria-controls="tab-compra">Compra semanal</button>
   </div>
 
   <!-- ===================== CALCULADORA ===================== -->
@@ -1270,6 +1276,14 @@ document.addEventListener('DOMContentLoaded', function(){
   <div id="tab-inventario" role="tabpanel" aria-labelledby="tab-btn-inventario" hidden>
     <section class="sheet">
       <iframe id="inventario-frame" title="Inventario físico" data-src="/inventario"
+        style="width:100%;height:82vh;min-height:560px;border:0;display:block;background:#0b0909"></iframe>
+    </section>
+  </div>
+
+  <!-- ===================== COMPRA SEMANAL ===================== -->
+  <div id="tab-compra" role="tabpanel" aria-labelledby="tab-btn-compra" hidden>
+    <section class="sheet">
+      <iframe id="compra-frame" title="Compra semanal" data-src="/compra-semanal/"
         style="width:100%;height:82vh;min-height:560px;border:0;display:block;background:#0b0909"></iframe>
     </section>
   </div>
@@ -2509,10 +2523,14 @@ document.addEventListener('DOMContentLoaded', function(){
   });
 
   // pestañas
-  var PANELES = {calc:'tab-calc', const:'tab-const', transporte:'tab-transporte', recepcion:'tab-recepcion', inventario:'tab-inventario'};
-  var BOTONES = {calc:'tab-btn-calc', const:'tab-btn-const', transporte:'tab-btn-transporte', recepcion:'tab-btn-recepcion', inventario:'tab-btn-inventario'};
+  var PANELES = {calc:'tab-calc', const:'tab-const', transporte:'tab-transporte', recepcion:'tab-recepcion', inventario:'tab-inventario', compra:'tab-compra'};
+  var BOTONES = {calc:'tab-btn-calc', const:'tab-btn-const', transporte:'tab-btn-transporte', recepcion:'tab-btn-recepcion', inventario:'tab-btn-inventario', compra:'tab-btn-compra'};
   function cargarInventario(){
     var f = $('inventario-frame');
+    if(f && !f.getAttribute('src')) f.setAttribute('src', f.dataset.src);
+  }
+  function cargarCompra(){
+    var f = $('compra-frame');
     if(f && !f.getAttribute('src')) f.setAttribute('src', f.dataset.src);
   }
   function verPestana(cual){
@@ -2537,6 +2555,7 @@ document.addEventListener('DOMContentLoaded', function(){
       if(destino === 'const') renderConst();
       if(destino === 'transporte') renderTransporte();
       if(destino === 'inventario') cargarInventario();
+      if(destino === 'compra') cargarCompra();
     });
   });
 
